@@ -11,3 +11,29 @@
   letter-spacing: 3px;
   font-size: 2rem;
 }
+
+/* Features */
+.features {
+  background-color: #e4e4e4;
+}
+
+.features i {
+  display: inline-block;
+  font-size: 24px;
+  background-color: white;
+  color: #555;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  line-height: 45px;
+  margin-bottom: 15px;
+}
+
+.features h5 {
+  font-size: 16px;
+  text-transform: uppercase;
+}
+
+.features p {
+  font-size: 14px;
+}
