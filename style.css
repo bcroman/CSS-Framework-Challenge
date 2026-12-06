@@ -62,3 +62,31 @@
   background-color: #aaa;
   border: 1px solid #555;
 }
+
+/* Showcase */
+.showcase {
+  background-color: #e4e4e4;
+}
+
+.showcase h2 {
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 26px;
+}
+
+.showcase h5 {
+  font-size: 16px;
+  text-transform: uppercase;
+}
+
+.showcase p {
+  font-size: 14px;
+}
+
+.showcase-img {
+  width: 100%;
+  aspect-ratio: 3 / 5;
+  object-fit: cover;
+  background-color: #aaa;
+  border: 1px solid #555;
+}
