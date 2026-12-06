@@ -37,3 +37,20 @@
 .features p {
   font-size: 14px;
 }
+
+/* services */
+.services {
+    background-color: #e4e4e4;
+}
+
+.services h2 {
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+.services p {
+    max-width: 600px;
+    font-size: 14px;
+}
