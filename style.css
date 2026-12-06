@@ -1,0 +1,13 @@
+/* Header Section */
+.hero {
+  background-color: #555;
+  background-image: url("images/hero.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.hero h1 {
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 2rem;
+}
